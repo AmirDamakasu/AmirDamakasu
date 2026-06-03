@@ -1,165 +1,141 @@
-# Hi 👋, I'm Muhammad Hassan Damakasu
+<div align="center">
 
-### Software Engineering Student | Full-Stack Developer | Flutter Developer | React Developer | Technology Entrepreneur
+ # Hi 👋, I'mMuhammad Hassan Damakasu
 
-Passionate Software Engineering student at Nile University of Nigeria with experience in developing mobile and web applications using Flutter, React, Firebase, and modern software engineering technologies. I enjoy building innovative digital solutions that solve real-world problems in healthcare, emergency response, and real estate.
+**Software Engineering Student · Full-Stack Developer · Flutter Developer · Technology Entrepreneur**
+
+Passionate about building innovative digital solutions in healthcare, emergency response, and real estate across Africa and beyond.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Hassan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-hassandamakasu-58079040b)
+[![GitHub](https://img.shields.io/badge/GitHub-AmirDamakasu-181717?style=flat-square&logo=github)](https://github.com/AmirDamakasu)
+[![Email](https://img.shields.io/badge/Email-muhammadhassandamakasu@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:muhammadhassandamakasu@gmail.com)
+
+</div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🎓 Software Engineering Student
-- 📱 Flutter Mobile Developer
-- 🌐 Full-Stack Developer
-- ⚛️ React mobile Developer
-- 🔥 java mobile Developer
-- 🚑 Developing an Ambulance Mobile System
-- 🏥 Creator of My Doctor App
-- 🏢 Building Dama Vision Real Estate Platform
-- 💡 Interested in SaaS, AI, Cloud Computing & Entrepreneurship
+- 🎓 Software Engineering student at **Nile University of Nigeria**
+- 📱 Mobile Developer — **Flutter / Dart / Java / React Native**
+- 🌐 Full-Stack Developer — **React · Firebase · Supabase · REST APIs**
+- 🚑 Building **Ambulance Mobile System** — real-time emergency dispatch & GPS tracking
+- 🏥 Creator of **My Doctor App** — connecting patients with healthcare providers
+- 🏢 Developing **Dama Vision** — a modern real estate platform
+- 🌾 Founder of **AgriLink Global** — agricultural trading & export marketplace
+- 💡 Interested in **SaaS · AI · Cloud Computing · Entrepreneurship**
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+### Languages
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-- Dart
-- Java
-- JavaScript
-- Python
-- React
-- SQL
-
-### Mobile Development
-
-- using Flutter devep app
-- Firebase & superbase for database backend
-- using java & react devep app
-
-
-### Frontend Development
-
-- React
-- HTML5
-- CSS3
-- JavaScript
+### Mobile & Frontend
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 ### Backend & Databases
-
-- Firebase Authentication
-- Cloud Firestore
-- MongoDB
-- MySQL
-- REST APIs
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00758F?style=flat-square&logo=mysql&logoColor=white)
 
 ### Tools & Platforms
-
-- Git
-- GitHub
-- Android Studio
-- VS Code
-- Xcode
-- Figma
-
----
-
-# 🚀 Featured Projects
-
-## 🏥 My Doctor App
-
-### About
-
-A healthcare mobile application developed using Flutter and Firebase that connects patients with hospitals, pharmacies, and healthcare providers. The platform enables users to search for nearby healthcare facilities, book appointments, manage medical records, and access healthcare services efficiently through a secure and user-friendly interface.
-
-### Technologies
-
-Flutter • Dart • Firebase • Firestore • Google Maps API
-
-### Repository
-
-🔗 https://github.com/AmirDamakasu/my-doctor-app
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 
 ---
 
-🌾 AgriLink Global
+## 🚀 Featured Projects
 
- About
- 
-AgriLink Global is a modern agricultural trading and export platform designed to connect farmers, suppliers, exporters, importers, and international buyers through a secure and efficient digital marketplace. The platform aims to simplify agricultural trade by providing access to verified agricultural products, trusted suppliers, product information, logistics support, and export services.
+### 🏥 My Doctor App
+> Healthcare mobile app connecting patients with hospitals, pharmacies & providers
 
-Key Features
-Agricultural product marketplace
-Import and export management
-Supplier and buyer connection
-Product catalog and search
-Request for quotation system
-Logistics and trade support
-Market information and agricultural insights
-Technologies
+A Flutter-based platform enabling users to search for nearby healthcare facilities, book appointments, manage medical records, and access healthcare services through a secure, user-friendly interface.
 
-React • JavaScript • Superbase • HTML5 • CSS3
+**Stack:** `Flutter` `Dart` `Firebase` `Firestore` `Google Maps API`
 
-Repository
-
-🔗 https://github.com/AmirDamakasu/agrilink-global
-
-## 🚑 Ambulance Mobile System
-
-### About
-
-An emergency ambulance dispatch and tracking platform designed to improve emergency response services. The application connects patients with nearby ambulance drivers, provides real-time GPS tracking, emergency notifications, route navigation, and administrative management tools to support faster and more efficient emergency healthcare delivery.
-
-### Technologies
-
-Flutter • Dart • Firebase • Firestore • Google Maps API • FCM
-
-### Repository
-
-🔗 https://github.com/AmirDamakasu/Ambulances_services-
+[![Repo](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github)](https://github.com/AmirDamakasu/my-doctor-app)
 
 ---
 
-## 🏢 Dama Vision Real Estate Platform
+### 🚑 Ambulance Mobile System
+> Real-time emergency dispatch & GPS tracking platform
 
-### About
+Connects patients with nearby ambulance drivers, provides live GPS tracking, emergency notifications, route navigation, and admin management tools — built for faster, more efficient emergency response.
 
-A modern real estate platform that connects buyers, sellers, and agents. Users can explore verified property listings, view images and property details, contact agents directly, and make informed property decisions through a seamless and user-friendly experience.
+**Stack:** `Flutter` `Dart` `Firebase` `Firestore` `Google Maps API` `FCM`
 
-### Technologies
-
-React • JavaScript • Superbase • HTML5 • CSS3
-
-### Repository
-
-🔗 https://github.com/AmirDamakasu/Dama_vision
+[![Repo](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github)](https://github.com/AmirDamakasu/Ambulances_services-)
 
 ---
 
-# 📈 GitHub Statistics
+### 🌾 AgriLink Global
+> Agricultural trading & export marketplace
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AmirDamakasu&show_icons=true&theme=tokyonight)
+A digital platform bridging farmers, exporters, importers, and international buyers — featuring product catalogues, supplier verification, RFQ management, logistics support, and market insights.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AmirDamakasu&layout=compact&theme=tokyonight)
+**Stack:** `React` `JavaScript` `Supabase` `HTML5` `CSS3`
 
----
-
-# 🎯 Career Goal
-
-To become a world-class Full-Stack Software Engineer and Technology Entrepreneur by building scalable software products, innovative SaaS platforms, and impactful digital solutions that solve real-world challenges across Africa and beyond.
+[![Repo](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github)](https://github.com/AmirDamakasu/agrilink-global)
 
 ---
 
-# 📫 Connect With Me
+### 🏢 Dama Vision Real Estate
+> Modern property discovery & agent connection platform
 
-📧 Email: muhammadhassandamakasu@gmail.com
+Users can explore verified listings, view property details and images, contact agents directly, and make informed decisions through a seamless experience.
 
-💼 LinkedIn:
-https://www.linkedin.com/in/muhammad-hassandamakasu-58079040b
+**Stack:** `React` `JavaScript` `Supabase` `HTML5` `CSS3`
 
-💻 GitHub:
-https://github.com/AmirDamakasu
+[![Repo](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github)](https://github.com/AmirDamakasu/Dama_vision)
 
 ---
 
-⭐ Feel free to explore my repositories and connect with me for collaboration, learning opportunities, and innovative technology projects.
+## 📊 GitHub Statistics
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AmirDamakasu&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirDamakasu&layout=compact&theme=github_dark&hide_border=true" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AmirDamakasu&theme=github-dark-blue&hide_border=true" />
+</div>
+
+---
+
+## 🎯 Career Goal
+
+To become a world-class Full-Stack Software Engineer and Technology Entrepreneur — building scalable software products, innovative SaaS platforms, and impactful digital solutions that address real-world challenges across **Africa and beyond**.
+
+---
+
+## 📫 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Hassan%20Damakasu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-hassandamakasu-58079040b)
+[![GitHub](https://img.shields.io/badge/GitHub-AmirDamakasu-181717?style=for-the-badge&logo=github)](https://github.com/AmirDamakasu)
+[![Instagram](https://img.shields.io/badge/Instagram-umarabbateeii-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/umarabbateeii)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadhassandamakasu@gmail.com)
+
+</div>
+
+---
+
+<div align="center">
+  <sub>⭐ If any of my projects helped you, consider leaving a star — it means a lot!</sub>
+</div>
