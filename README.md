@@ -1,8 +1,6 @@
-
-
 <div align="center">
 
-# Hi 👋, Muhammad Hassan Damakasu
+# Hi 👋, I'm Muhammad Hassan Damakasu
 
 **Software Engineering Student · Full-Stack Developer · Flutter Developer · Technology Entrepreneur**
 
@@ -70,7 +68,9 @@ A Flutter-based platform enabling users to search for nearby healthcare faciliti
 
 **Stack:** `Flutter` `Dart` `Firebase` `Firestore` `Google Maps API`
 
-[![Repo](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github)](https://github.com/AmirDamakasu/my-doctor-app)
+<a href="https://github.com/AmirDamakasu/my-doctor-app">
+  <img src="https://img.shields.io/badge/🔗%20View%20Repository-Click%20Here-2ea44f?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 ---
 
@@ -81,7 +81,9 @@ Connects patients with nearby ambulance drivers, provides live GPS tracking, eme
 
 **Stack:** `Flutter` `Dart` `Firebase` `Firestore` `Google Maps API` `FCM`
 
-[![Repo](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github)](https://github.com/AmirDamakasu/Ambulances_services-)
+<a href="https://github.com/AmirDamakasu/Ambulances_services-">
+  <img src="https://img.shields.io/badge/🔗%20View%20Repository-Click%20Here-2ea44f?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 ---
 
@@ -92,7 +94,9 @@ A digital platform bridging farmers, exporters, importers, and international buy
 
 **Stack:** `React` `JavaScript` `Supabase` `HTML5` `CSS3`
 
-[![Repo](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github)](https://github.com/AmirDamakasu/agrilink-global)
+<a href="https://github.com/AmirDamakasu/agrilink-global">
+  <img src="https://img.shields.io/badge/🔗%20View%20Repository-Click%20Here-2ea44f?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 ---
 
@@ -103,7 +107,9 @@ Users can explore verified listings, view property details and images, contact a
 
 **Stack:** `React` `JavaScript` `Supabase` `HTML5` `CSS3`
 
-[![Repo](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github)](https://github.com/AmirDamakasu/Dama_vision)
+<a href="https://github.com/AmirDamakasu/Dama_vision">
+  <img src="https://img.shields.io/badge/🔗%20View%20Repository-Click%20Here-2ea44f?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 ---
 
