@@ -33,11 +33,10 @@ Passionate Software Engineering student at Nile University of Nigeria with exper
 
 ### Mobile Development
 
-- Flutter
-- Firebase
-- Google Maps API
-- Geolocation Services
-- Firebase Cloud Messaging (FCM)
+- using Flutter devep app
+- Firebase & superbase for database backend
+- using java & react devep app
+
 
 ### Frontend Development
 
