@@ -1,6 +1,8 @@
+
+
 <div align="center">
 
- # Hi 👋, I'mMuhammad Hassan Damakasu
+# Hi 👋, Muhammad Hassan Damakasu
 
 **Software Engineering Student · Full-Stack Developer · Flutter Developer · Technology Entrepreneur**
 
@@ -8,6 +10,7 @@ Passionate about building innovative digital solutions in healthcare, emergency 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Hassan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-hassandamakasu-58079040b)
 [![GitHub](https://img.shields.io/badge/GitHub-AmirDamakasu-181717?style=flat-square&logo=github)](https://github.com/AmirDamakasu)
+[![Instagram](https://img.shields.io/badge/Instagram-amirdamakasu-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/amirdamakasu)
 [![Email](https://img.shields.io/badge/Email-muhammadhassandamakasu@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:muhammadhassandamakasu@gmail.com)
 
 </div>
@@ -104,19 +107,6 @@ Users can explore verified listings, view property details and images, contact a
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AmirDamakasu&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirDamakasu&layout=compact&theme=github_dark&hide_border=true" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AmirDamakasu&theme=github-dark-blue&hide_border=true" />
-</div>
-
----
-
 ## 🎯 Career Goal
 
 To become a world-class Full-Stack Software Engineer and Technology Entrepreneur — building scalable software products, innovative SaaS platforms, and impactful digital solutions that address real-world challenges across **Africa and beyond**.
@@ -129,7 +119,7 @@ To become a world-class Full-Stack Software Engineer and Technology Entrepreneur
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Hassan%20Damakasu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-hassandamakasu-58079040b)
 [![GitHub](https://img.shields.io/badge/GitHub-AmirDamakasu-181717?style=for-the-badge&logo=github)](https://github.com/AmirDamakasu)
-[![Instagram](https://img.shields.io/badge/Instagram-umarabbateeii-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/umarabbateeii)
+[![Instagram](https://img.shields.io/badge/Instagram-amirdamakasu-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/amirdamakasu)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadhassandamakasu@gmail.com)
 
 </div>
