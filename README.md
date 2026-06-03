@@ -11,8 +11,8 @@ Passionate Software Engineering student at Nile University of Nigeria with exper
 - 🎓 Software Engineering Student
 - 📱 Flutter Mobile Developer
 - 🌐 Full-Stack Developer
-- ⚛️ React Developer
-- 🔥 Firebase Developer
+- ⚛️ React mobile Developer
+- 🔥 java mobile Developer
 - 🚑 Developing an Ambulance Mobile System
 - 🏥 Creator of My Doctor App
 - 🏢 Building Dama Vision Real Estate Platform
